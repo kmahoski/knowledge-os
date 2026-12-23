@@ -1,0 +1,2267 @@
+{
+  "version": 2,
+  "personal": {
+    "version": 1,
+    "collections": [
+      {
+        "id": "about",
+        "name": "Self-Knowledge",
+        "icon": "UserRound",
+        "color": "#7754ed"
+      },
+      {
+        "id": "people",
+        "name": "Relationships",
+        "icon": "UsersRound",
+        "color": "#ec6897"
+      },
+      {
+        "id": "memories",
+        "name": "Memories",
+        "icon": "Camera",
+        "color": "#398aeb"
+      },
+      {
+        "id": "tastes",
+        "name": "Tastes & Preferences",
+        "icon": "Heart",
+        "color": "#f37e51"
+      },
+      {
+        "id": "ideas",
+        "name": "Ideas & Goals",
+        "icon": "Lightbulb",
+        "color": "#e7a122"
+      },
+      {
+        "id": "life",
+        "name": "Everyday Life",
+        "icon": "Leaf",
+        "color": "#15ad96"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "about",
+        "title": "About Me",
+        "c": "about",
+        "x": 498,
+        "y": 347,
+        "size": 68,
+        "rank": 1,
+        "body": "I think best on long walks. I draw the places I want to remember, take photos of my friends, and play the same piano pieces for years.\n\n## A good day lately\nA free morning, coffee by the window, and a little time to make something with my hands. By evening I usually want company, especially if we can cook together.",
+        "tags": [
+          "identity",
+          "creativity",
+          "friendship"
+        ],
+        "date": "2026-12-21",
+        "example": true,
+        "updated": "2026-12-21T12:00:00",
+        "star": true
+      },
+      {
+        "id": "values",
+        "title": "My Values",
+        "c": "about",
+        "x": 388,
+        "y": 239,
+        "size": 28,
+        "rank": 1,
+        "body": "I care about being someone people can count on. Lately that means saying yes less often and showing up when I do.\n\n## A small test\nWhen Mira asked for help moving her desk, I had half an hour. We carried it upstairs together, and I still made it home in time for dinner.",
+        "tags": [
+          "identity",
+          "friendship"
+        ],
+        "date": "2026-11-19",
+        "example": true,
+        "updated": "2026-11-19T12:00:00",
+        "star": true
+      },
+      {
+        "id": "energy",
+        "title": "What Gives Me Energy",
+        "c": "about",
+        "x": 607,
+        "y": 271,
+        "size": 19,
+        "rank": 2,
+        "body": "A walk with one friend leaves me buzzing for hours. After a crowded dinner I need the whole next morning to myself.\n\n## What worked this week\nAlex and I took the canal path after work. Somewhere between the two bridges I started thinking about taking photos again.",
+        "tags": [
+          "energy",
+          "friendship",
+          "outdoors"
+        ],
+        "date": "2026-12-13",
+        "example": true,
+        "updated": "2026-12-13T12:00:00",
+        "star": false
+      },
+      {
+        "id": "alone",
+        "title": "Time Alone",
+        "c": "about",
+        "x": 378,
+        "y": 382,
+        "size": 17,
+        "rank": 2,
+        "body": "I like being alone in places where I can hear other people nearby. The back table in the library is almost perfect.\n\nThe librarian stamps returns on the other side of the shelves. I can usually read for an hour there without checking the time. I want that feeling at home.",
+        "tags": [
+          "quiet",
+          "reading"
+        ],
+        "date": "2026-09-24",
+        "example": true,
+        "updated": "2026-09-24T12:00:00",
+        "star": false
+      },
+      {
+        "id": "limits",
+        "title": "My Boundaries",
+        "c": "about",
+        "x": 316,
+        "y": 311,
+        "size": 14,
+        "rank": 3,
+        "body": "I keep one weeknight free and leave the phone in the kitchen after dinner. I tell close friends they can call if it matters.\n\n## A phrase I can use\n“I'd like to see you. Could we do breakfast this weekend?” That feels easier than giving a long account of why I'm tired.",
+        "tags": [
+          "energy",
+          "habits"
+        ],
+        "date": "2026-10-07",
+        "example": true,
+        "updated": "2026-10-07T12:00:00",
+        "star": false
+      },
+      {
+        "id": "strength",
+        "title": "How I Learn",
+        "c": "about",
+        "x": 602,
+        "y": 429,
+        "size": 17,
+        "rank": 2,
+        "body": "I learn by copying a small detail, closing the reference, then trying it again. The second attempt shows me what I missed.\n\n## Drawing hands\nYesterday I drew the same thumb six times. On the last try I finally noticed how much of its shape comes from the gap beside the index finger.",
+        "tags": [
+          "practice",
+          "drawing"
+        ],
+        "date": "2026-11-03",
+        "example": true,
+        "updated": "2026-11-03T12:00:00",
+        "star": false
+      },
+      {
+        "id": "journal",
+        "title": "Morning Pages",
+        "c": "about",
+        "x": 424,
+        "y": 475,
+        "size": 23,
+        "rank": 1,
+        "body": "One page before breakfast is enough. I keep losing the date among the scribbles, so I've started writing it in blue.\n\n## A line worth keeping\n“The first person awake in the building always seems to be moving a chair.” I wonder what a recording of this room would sound like at six.",
+        "tags": [
+          "mornings",
+          "practice",
+          "habits"
+        ],
+        "date": "2026-12-18",
+        "example": true,
+        "updated": "2026-12-18T12:00:00",
+        "star": false
+      },
+      {
+        "id": "people",
+        "title": "My Circle",
+        "c": "people",
+        "x": 178,
+        "y": 209,
+        "size": 48,
+        "rank": 1,
+        "body": "Mira knows what I'm trying to say halfway through a sentence. Alex waits for the other half. I need both kinds of friend.\n\n## A small tradition to keep\nOn birthdays I want to send a photo and a memory from the last year. Grandma still has a drawer full of handwritten ones.",
+        "tags": [
+          "friendship",
+          "family"
+        ],
+        "date": "2026-12-09",
+        "example": true,
+        "updated": "2026-12-09T12:00:00",
+        "star": false
+      },
+      {
+        "id": "mira",
+        "title": "Mira",
+        "c": "people",
+        "x": 277,
+        "y": 100,
+        "size": 24,
+        "rank": 1,
+        "body": "Mira and I met at a drawing class when we both turned up a week early. We spent the afternoon sketching the locked door.\n\nShe likes postcards, strong coffee and concerts in tiny rooms. For her next birthday, print the old drawing on a card and ask her to sketch the building again.",
+        "tags": [
+          "friendship",
+          "drawing"
+        ],
+        "date": "2026-10-17",
+        "example": true,
+        "updated": "2026-10-17T12:00:00",
+        "star": true
+      },
+      {
+        "id": "alex",
+        "title": "Alex",
+        "c": "people",
+        "x": 60,
+        "y": 156,
+        "size": 19,
+        "rank": 2,
+        "body": "Alex carries a little recorder everywhere. On our last walk he stopped under a bridge to catch the echo of bicycle bells.\n\n## Ask next time\nWould he lend me the recorder for a weekend? I want a clean recording of the bakery shutters going up, before buses start running.",
+        "tags": [
+          "friendship",
+          "sound"
+        ],
+        "date": "2026-12-12",
+        "example": true,
+        "updated": "2026-12-12T12:00:00",
+        "star": false
+      },
+      {
+        "id": "grandma",
+        "title": "Grandma",
+        "c": "people",
+        "x": 181,
+        "y": 50,
+        "size": 18,
+        "rank": 1,
+        "body": "Grandma can identify everyone in a photograph by their shoes. She's promised to go through the blue biscuit tin with me.\n\n## Questions for Sunday\nWho took the photo of the wooden jetty? Where did she buy the red enamel kettle? Ask before recording her answers, and send her the prints she wants.",
+        "tags": [
+          "family",
+          "photography",
+          "stories"
+        ],
+        "date": "2026-12-06",
+        "example": true,
+        "updated": "2026-12-06T12:00:00",
+        "star": false
+      },
+      {
+        "id": "family",
+        "title": "Family Traditions",
+        "c": "people",
+        "x": 90,
+        "y": 314,
+        "size": 21,
+        "rank": 1,
+        "body": "We write the year under the lid of the jam jar we open on the first Sunday of winter. Each of us adds a tiny drawing.\n\nI found three lids in the cutlery drawer. The wobbly pear on the oldest one is mine. I should photograph the set before the ink fades.",
+        "tags": [
+          "family",
+          "rituals"
+        ],
+        "date": "2026-12-20",
+        "example": true,
+        "updated": "2026-12-20T12:00:00",
+        "star": false
+      },
+      {
+        "id": "friends",
+        "title": "Old Friends",
+        "c": "people",
+        "x": 54,
+        "y": 56,
+        "size": 13,
+        "rank": 3,
+        "body": "Our old film group still trades recommendations in a quiet group chat. Every few months someone suggests meeting in person.\n\n## My turn to organize\nInvite everyone for a double bill next month. Keep it small, let whoever arrives first pick the first film, and make a big bowl of popcorn.",
+        "tags": [
+          "friendship",
+          "film"
+        ],
+        "date": "2026-11-14",
+        "example": true,
+        "updated": "2026-11-14T12:00:00",
+        "star": false
+      },
+      {
+        "id": "memories",
+        "title": "Milestones",
+        "c": "memories",
+        "x": 496,
+        "y": 125,
+        "size": 45,
+        "rank": 1,
+        "body": "The moments I remember most clearly have an object attached. A train ticket, a brass key, a sketchbook with a bent corner.\n\n## A box on the high shelf\nI started keeping these things together. On a slip of paper beside each one I wrote where I was, who came along, and what I can still hear.",
+        "tags": [
+          "memories",
+          "stories"
+        ],
+        "date": "2026-11-29",
+        "example": true,
+        "updated": "2026-11-29T12:00:00",
+        "star": false
+      },
+      {
+        "id": "lake",
+        "title": "A Summer by the Lake",
+        "c": "memories",
+        "x": 399,
+        "y": 39,
+        "size": 21,
+        "rank": 2,
+        "body": "At the lake we left our sandals on the warm boards of the jetty. By the time we came back the rain had filled them.\n\nGrandma had wrapped the camera in her cardigan. The last frame on the roll shows the two of us laughing with our shoes upside down.",
+        "tags": [
+          "family",
+          "outdoors",
+          "photography"
+        ],
+        "date": "2011-07-28",
+        "example": true,
+        "updated": "2011-07-28T12:00:00",
+        "star": true
+      },
+      {
+        "id": "concert",
+        "title": "First Concert",
+        "c": "memories",
+        "x": 620,
+        "y": 61,
+        "size": 17,
+        "rank": 2,
+        "body": "My first piano concert was in a hall so small I could hear the pedal creak. Mira and I sat in the very last row.\n\nOn the way home we tried to hum the encore. Neither of us remembered the melody, but we agreed on the precise moment the room went quiet.",
+        "tags": [
+          "music",
+          "friendship",
+          "memories"
+        ],
+        "date": "2018-04-14",
+        "example": true,
+        "updated": "2018-04-14T12:00:00",
+        "star": false
+      },
+      {
+        "id": "trip",
+        "title": "Train to Vienna",
+        "c": "memories",
+        "x": 710,
+        "y": 131,
+        "size": 21,
+        "rank": 1,
+        "body": "On the night train to Vienna, the window turned into a mirror. I drew the stranger opposite me by watching his reflection.\n\nI tucked the ticket into the sketchbook. There are three stations written on the back, each next to a word for the sound the doors made.",
+        "tags": [
+          "memories",
+          "drawing",
+          "sound"
+        ],
+        "date": "2019-09-03",
+        "example": true,
+        "updated": "2019-09-03T12:00:00",
+        "star": false
+      },
+      {
+        "id": "move",
+        "title": "Moving Day",
+        "c": "memories",
+        "x": 567,
+        "y": 201,
+        "size": 14,
+        "rank": 3,
+        "body": "I spent the first evening in this flat sitting on a box marked KITCHEN, watching a square of sunlight move across the wall.\n\nThe first thing I unpacked was the green reading lamp. It looked absurd standing alone in that big room. A year later it's still in the same spot.",
+        "tags": [
+          "home",
+          "memories"
+        ],
+        "date": "2025-08-02",
+        "example": true,
+        "updated": "2025-08-02T12:00:00",
+        "star": false
+      },
+      {
+        "id": "book",
+        "title": "First Sketchbook",
+        "c": "memories",
+        "x": 313,
+        "y": 181,
+        "size": 16,
+        "rank": 3,
+        "body": "My first sketchbook cost less than the pencil I used in it. I took it everywhere and filled half of it with bus stops.\n\nI still like page seventeen. Two people waiting, one empty bench, six lines of rain. I want to draw that corner again in winter.",
+        "tags": [
+          "drawing",
+          "memories"
+        ],
+        "date": "2014-02-22",
+        "example": true,
+        "updated": "2014-02-22T12:00:00",
+        "star": false
+      },
+      {
+        "id": "tastes",
+        "title": "Things I Love",
+        "c": "tastes",
+        "x": 824,
+        "y": 249,
+        "size": 48,
+        "rank": 1,
+        "body": "I keep coming back to the same things. A little grain in a photograph, a soft piano, a room with one beautiful lamp.\n\n## A pattern\nWhen I browse old favorites I notice how often there's a pause. I like a little space to imagine what happens outside the frame.",
+        "tags": [
+          "taste",
+          "quiet"
+        ],
+        "date": "2026-12-02",
+        "example": true,
+        "updated": "2026-12-02T12:00:00",
+        "star": false
+      },
+      {
+        "id": "music",
+        "title": "Piano Music",
+        "c": "tastes",
+        "x": 913,
+        "y": 134,
+        "size": 24,
+        "rank": 1,
+        "body": "I prefer solo piano in a small room, especially when the recording keeps the faint sound of the keys lifting.\n\n## Listening lately\nFor a slow morning, I usually reach for a recording of Debussy's preludes. I'd like to compare two performances with friends and see which details they hear first.",
+        "tags": [
+          "music",
+          "sound",
+          "taste"
+        ],
+        "date": "2026-12-04",
+        "example": true,
+        "updated": "2026-12-04T12:00:00",
+        "star": false
+      },
+      {
+        "id": "food",
+        "title": "Sunday Breakfast",
+        "c": "tastes",
+        "x": 950,
+        "y": 326,
+        "size": 16,
+        "rank": 2,
+        "body": "My ideal Sunday breakfast is dark toast, apricot jam, eggs with soft yolks, and enough coffee for a second cup.\n\nGrandma taught me to warm the plates on top of the kettle. I still do it when she's coming over, mostly because it makes her smile.",
+        "tags": [
+          "mornings",
+          "family",
+          "rituals"
+        ],
+        "date": "2026-12-13",
+        "example": true,
+        "updated": "2026-12-13T12:00:00",
+        "star": false
+      },
+      {
+        "id": "photo",
+        "title": "Film Photography",
+        "c": "tastes",
+        "x": 764,
+        "y": 363,
+        "size": 23,
+        "rank": 1,
+        "body": "I like the delay between taking a picture and seeing it. By the time I collect the prints, I've forgotten the little details.\n\n## Last roll\nA yellow scarf in a café window. A pigeon in the corner of a portrait. The picture I almost skipped turned out to be my favorite.",
+        "tags": [
+          "photography",
+          "creativity"
+        ],
+        "date": "2026-11-08",
+        "example": true,
+        "updated": "2026-11-08T12:00:00",
+        "star": false
+      },
+      {
+        "id": "design",
+        "title": "Simple Interiors",
+        "c": "tastes",
+        "x": 717,
+        "y": 228,
+        "size": 13,
+        "rank": 3,
+        "body": "I like pale wood, a dark green accent, and a pool of warm light at eye level. Overhead lights make a room feel temporary.\n\nBefore buying another shelf, tape its outline on the wall. I want a place for art supplies that still leaves room for the afternoon light.",
+        "tags": [
+          "home",
+          "taste"
+        ],
+        "date": "2026-10-21",
+        "example": true,
+        "updated": "2026-10-21T12:00:00",
+        "star": false
+      },
+      {
+        "id": "films",
+        "title": "Favorite Films",
+        "c": "tastes",
+        "x": 964,
+        "y": 232,
+        "size": 13,
+        "rank": 3,
+        "body": "I love films that linger in ordinary rooms. After watching Perfect Days I kept noticing the shadows of trees on windows.\n\n## For the next film night\nPair it with Paterson. Ask everyone which repeated detail they would have missed if they'd seen only the first ten minutes.",
+        "tags": [
+          "film",
+          "taste",
+          "stories"
+        ],
+        "date": "2026-09-18",
+        "example": true,
+        "updated": "2026-09-18T12:00:00",
+        "star": false
+      },
+      {
+        "id": "ideas",
+        "title": "Ideas to Explore",
+        "c": "ideas",
+        "x": 737,
+        "y": 554,
+        "size": 48,
+        "rank": 1,
+        "body": "The ideas I keep reopening all start with something close to home. A street sound, a family photo, a small empty wall.\n\n## This winter\nPick one idea I can share with somebody by Sunday. The sound map could begin with just three short clips from the walk home.",
+        "tags": [
+          "ideas",
+          "creativity"
+        ],
+        "date": "2026-12-22",
+        "example": true,
+        "updated": "2026-12-22T12:00:00",
+        "star": false
+      },
+      {
+        "id": "sound",
+        "title": "Sound Map",
+        "c": "ideas",
+        "x": 869,
+        "y": 472,
+        "size": 24,
+        "rank": 1,
+        "body": "I'd like to draw a map of my neighborhood that you can listen to. Each street corner gets ten seconds of sound.\n\n## First three stops\nThe bell under the bridge, the bakery shutters, and the rustle of the plane trees. Record early enough to avoid catching people's conversations.",
+        "tags": [
+          "sound",
+          "outdoors",
+          "ideas"
+        ],
+        "date": "2026-12-15",
+        "example": true,
+        "updated": "2026-12-15T12:00:00",
+        "star": true
+      },
+      {
+        "id": "album",
+        "title": "Family Archive",
+        "c": "ideas",
+        "x": 614,
+        "y": 628,
+        "size": 23,
+        "rank": 1,
+        "body": "Make a small book of family photographs with one handwritten sentence from the person who remembers each scene.\n\n## First spread\nStart with the jetty photo. Leave space for Grandma's version next to mine. I suspect we remember completely different things about that afternoon.",
+        "tags": [
+          "family",
+          "photography",
+          "ideas"
+        ],
+        "date": "2026-12-07",
+        "example": true,
+        "updated": "2026-12-07T12:00:00",
+        "star": false
+      },
+      {
+        "id": "sketch",
+        "title": "A Sketch a Day",
+        "c": "ideas",
+        "x": 565,
+        "y": 530,
+        "size": 17,
+        "rank": 2,
+        "body": "For a month I'll draw one object on the breakfast table. The same cup is allowed as many times as I like.\n\n## Day one\nThe cup took seven minutes. The shadow took another twelve. Tomorrow I want to start with the shadow and let the outline come last.",
+        "tags": [
+          "drawing",
+          "practice",
+          "mornings"
+        ],
+        "date": "2026-12-19",
+        "example": true,
+        "updated": "2026-12-19T12:00:00",
+        "star": false
+      },
+      {
+        "id": "studio",
+        "title": "Home Studio",
+        "c": "ideas",
+        "x": 868,
+        "y": 662,
+        "size": 16,
+        "rank": 2,
+        "body": "The alcove beside the window is just wide enough for a drawing board. I could make a studio that folds away after dinner.\n\nI measured twice. There's room for a board eighty centimeters wide and a narrow drawer for negatives. Try a cardboard model before ordering hinges.",
+        "tags": [
+          "home",
+          "drawing",
+          "ideas"
+        ],
+        "date": "2026-10-30",
+        "example": true,
+        "updated": "2026-10-30T12:00:00",
+        "star": false
+      },
+      {
+        "id": "club",
+        "title": "Listening Club",
+        "c": "ideas",
+        "x": 719,
+        "y": 726,
+        "size": 14,
+        "rank": 3,
+        "body": "Invite three friends over for an evening where everyone brings one track and tells the story of the first time they heard it.\n\n## First invitation\nAsk Mira to bring the piece she kept playing after our first concert. Make tea, turn the lights down, and listen all the way through.",
+        "tags": [
+          "music",
+          "friendship",
+          "ideas"
+        ],
+        "date": "2026-11-23",
+        "example": true,
+        "updated": "2026-11-23T12:00:00",
+        "star": false
+      },
+      {
+        "id": "life",
+        "title": "My Routines",
+        "c": "life",
+        "x": 202,
+        "y": 538,
+        "size": 48,
+        "rank": 1,
+        "body": "My days go better with two familiar edges. A quiet cup of coffee to start and a short walk before I settle in for the night.\n\n## A lighter week\nI tried planning every hour once and spent most of the week rearranging the plan. These two habits are easier to return to after a busy day.",
+        "tags": [
+          "habits",
+          "rituals"
+        ],
+        "date": "2026-12-16",
+        "example": true,
+        "updated": "2026-12-16T12:00:00",
+        "star": false
+      },
+      {
+        "id": "walk",
+        "title": "Evening Walks",
+        "c": "life",
+        "x": 91,
+        "y": 421,
+        "size": 21,
+        "rank": 1,
+        "body": "The long way home adds eighteen minutes. I follow the canal until the streetlights come on, then cross at the second bridge.\n\nIn winter the water turns the color of ink. Leave the headphones at home tomorrow and listen for the bells under the arch.",
+        "tags": [
+          "outdoors",
+          "habits",
+          "sound"
+        ],
+        "date": "2026-12-17",
+        "example": true,
+        "updated": "2026-12-17T12:00:00",
+        "star": true
+      },
+      {
+        "id": "habit",
+        "title": "Screen-Free Sundays",
+        "c": "life",
+        "x": 231,
+        "y": 700,
+        "size": 20,
+        "rank": 2,
+        "body": "I leave my phone in a drawer from breakfast until lunch on Sundays. The first few times I kept reaching for my empty pocket.\n\n## Last weekend\nI finished a chapter and made a small drawing of the windowsill. Four hours feels like a stretch I can repeat.",
+        "tags": [
+          "habits",
+          "quiet",
+          "reading"
+        ],
+        "date": "2026-12-20",
+        "example": true,
+        "updated": "2026-12-20T12:00:00",
+        "star": false
+      },
+      {
+        "id": "coffee",
+        "title": "Morning Coffee",
+        "c": "life",
+        "x": 77,
+        "y": 632,
+        "size": 25,
+        "rank": 1,
+        "body": "I grind just enough for one cup on weekdays. While the kettle heats, I open the curtains and put a notebook on the table.\n\nThe blue mug has a chip by the handle. I always turn it away when I draw it. Tomorrow I'll keep the chip in the picture.",
+        "tags": [
+          "mornings",
+          "rituals"
+        ],
+        "date": "2026-12-14",
+        "example": true,
+        "updated": "2026-12-14T12:00:00",
+        "star": false
+      },
+      {
+        "id": "space",
+        "title": "Reading Corner",
+        "c": "life",
+        "x": 385,
+        "y": 648,
+        "size": 23,
+        "rank": 1,
+        "body": "The green lamp, the old chair and a pile of library books finally have their own corner. The chair faces the window.\n\nMy favorite time here is just after dinner, when the neighbors start playing piano upstairs. I can usually get through a chapter before the scales end.",
+        "tags": [
+          "home",
+          "reading",
+          "quiet"
+        ],
+        "date": "2026-11-28",
+        "example": true,
+        "updated": "2026-11-28T12:00:00",
+        "star": false
+      },
+      {
+        "id": "focus",
+        "title": "Deep Work",
+        "c": "life",
+        "x": 295,
+        "y": 466,
+        "size": 18,
+        "rank": 2,
+        "body": "My clearest hour starts just after breakfast. I put one problem on a sheet of paper and leave the rest of the desk empty.\n\n## A useful ending\nBefore I stop, I write down the next small move. Opening the notebook is much easier when yesterday's page ends with a question.",
+        "tags": [
+          "practice",
+          "mornings",
+          "habits"
+        ],
+        "date": "2026-12-11",
+        "example": true,
+        "updated": "2026-12-11T12:00:00",
+        "star": false
+      }
+    ],
+    "links": [
+      [
+        "about",
+        "values"
+      ],
+      [
+        "about",
+        "people"
+      ],
+      [
+        "about",
+        "memories"
+      ],
+      [
+        "about",
+        "tastes"
+      ],
+      [
+        "about",
+        "ideas"
+      ],
+      [
+        "about",
+        "life"
+      ],
+      [
+        "about",
+        "energy"
+      ],
+      [
+        "about",
+        "strength"
+      ],
+      [
+        "about",
+        "walk"
+      ],
+      [
+        "values",
+        "limits"
+      ],
+      [
+        "values",
+        "mira"
+      ],
+      [
+        "energy",
+        "alone"
+      ],
+      [
+        "energy",
+        "alex"
+      ],
+      [
+        "alone",
+        "space"
+      ],
+      [
+        "alone",
+        "limits"
+      ],
+      [
+        "limits",
+        "habit"
+      ],
+      [
+        "strength",
+        "sketch"
+      ],
+      [
+        "strength",
+        "focus"
+      ],
+      [
+        "journal",
+        "coffee"
+      ],
+      [
+        "journal",
+        "sound"
+      ],
+      [
+        "journal",
+        "alone"
+      ],
+      [
+        "people",
+        "mira"
+      ],
+      [
+        "people",
+        "alex"
+      ],
+      [
+        "people",
+        "grandma"
+      ],
+      [
+        "people",
+        "family"
+      ],
+      [
+        "people",
+        "friends"
+      ],
+      [
+        "mira",
+        "sketch"
+      ],
+      [
+        "mira",
+        "concert"
+      ],
+      [
+        "alex",
+        "sound"
+      ],
+      [
+        "alex",
+        "walk"
+      ],
+      [
+        "grandma",
+        "family"
+      ],
+      [
+        "grandma",
+        "album"
+      ],
+      [
+        "grandma",
+        "lake"
+      ],
+      [
+        "family",
+        "food"
+      ],
+      [
+        "family",
+        "album"
+      ],
+      [
+        "friends",
+        "films"
+      ],
+      [
+        "friends",
+        "club"
+      ],
+      [
+        "memories",
+        "lake"
+      ],
+      [
+        "memories",
+        "concert"
+      ],
+      [
+        "memories",
+        "trip"
+      ],
+      [
+        "memories",
+        "move"
+      ],
+      [
+        "memories",
+        "book"
+      ],
+      [
+        "lake",
+        "photo"
+      ],
+      [
+        "lake",
+        "album"
+      ],
+      [
+        "concert",
+        "music"
+      ],
+      [
+        "concert",
+        "club"
+      ],
+      [
+        "trip",
+        "sound"
+      ],
+      [
+        "trip",
+        "book"
+      ],
+      [
+        "move",
+        "design"
+      ],
+      [
+        "move",
+        "space"
+      ],
+      [
+        "book",
+        "sketch"
+      ],
+      [
+        "tastes",
+        "music"
+      ],
+      [
+        "tastes",
+        "food"
+      ],
+      [
+        "tastes",
+        "photo"
+      ],
+      [
+        "tastes",
+        "design"
+      ],
+      [
+        "tastes",
+        "films"
+      ],
+      [
+        "music",
+        "club"
+      ],
+      [
+        "food",
+        "coffee"
+      ],
+      [
+        "food",
+        "habit"
+      ],
+      [
+        "photo",
+        "walk"
+      ],
+      [
+        "photo",
+        "album"
+      ],
+      [
+        "design",
+        "studio"
+      ],
+      [
+        "design",
+        "space"
+      ],
+      [
+        "films",
+        "photo"
+      ],
+      [
+        "ideas",
+        "sound"
+      ],
+      [
+        "ideas",
+        "album"
+      ],
+      [
+        "ideas",
+        "sketch"
+      ],
+      [
+        "ideas",
+        "studio"
+      ],
+      [
+        "ideas",
+        "club"
+      ],
+      [
+        "sound",
+        "walk"
+      ],
+      [
+        "album",
+        "studio"
+      ],
+      [
+        "sketch",
+        "coffee"
+      ],
+      [
+        "studio",
+        "focus"
+      ],
+      [
+        "club",
+        "mira"
+      ],
+      [
+        "life",
+        "walk"
+      ],
+      [
+        "life",
+        "habit"
+      ],
+      [
+        "life",
+        "coffee"
+      ],
+      [
+        "life",
+        "space"
+      ],
+      [
+        "life",
+        "focus"
+      ],
+      [
+        "walk",
+        "habit"
+      ],
+      [
+        "habit",
+        "space"
+      ],
+      [
+        "coffee",
+        "focus"
+      ],
+      [
+        "space",
+        "music"
+      ]
+    ],
+    "recent": [
+      "lake",
+      "mira",
+      "sound"
+    ],
+    "options": {
+      "labels": true,
+      "tags": true,
+      "dots": true
+    }
+  },
+  "domain": {
+    "version": 1,
+    "nodes": [
+      {
+        "id": "ml",
+        "title": "Machine Learning",
+        "x": 496,
+        "y": 358,
+        "size": 66,
+        "rank": 1,
+        "c": "ml",
+        "body": "Machine learning is a branch of artificial intelligence that enables systems to learn from data and improve with experience.\n\n## A useful baseline\n\nSuppose a classifier gets 94% of its predictions right. If one class accounts for 95% of the examples, always guessing that class would do better. I like to record the simplest baseline alongside every score, especially when the classes are uneven.",
+        "tags": [
+          "AI",
+          "algorithms",
+          "models"
+        ],
+        "star": true,
+        "updated": "2026-12-23T09:35:00.000Z"
+      },
+      {
+        "id": "dl",
+        "title": "Deep Learning",
+        "x": 493,
+        "y": 183,
+        "size": 30,
+        "rank": 1,
+        "c": "ml",
+        "body": "Deep learning stacks trainable layers to build representations in stages. A later layer can combine simpler features into patterns that span much of the input.\n\n## From edges to objects\n\nIn an image classifier, an early filter might respond to a dark edge. A deeper layer can combine edges into textures or contours. Inspecting a few activations on the same image makes the change in scale easier to see.",
+        "tags": [
+          "neural networks",
+          "representations"
+        ],
+        "star": false,
+        "updated": "2026-12-23T08:17:00.000Z"
+      },
+      {
+        "id": "gnn",
+        "title": "Graph Neural Networks",
+        "x": 344,
+        "y": 474,
+        "size": 27,
+        "rank": 1,
+        "c": "ml",
+        "body": "Graph neural networks learn from connected data. A node updates its representation by combining its own features with information from neighboring nodes.\n\n## Message passing\n\nIn a citation graph, each paper starts with features from its abstract. After one round of updates, its representation can include information from directly linked papers. A second round brings in papers two links away. More rounds extend the reach but can make distinct nodes look alike.",
+        "tags": [
+          "graphs",
+          "neural networks",
+          "representations"
+        ],
+        "star": true,
+        "updated": "2026-12-23T06:59:00.000Z"
+      },
+      {
+        "id": "rl",
+        "title": "Reinforcement Learning",
+        "x": 632,
+        "y": 302,
+        "size": 20,
+        "rank": 2,
+        "c": "ml",
+        "body": "In reinforcement learning, an agent learns how to act from the rewards it receives over time. A choice can affect rewards many steps later.\n\n## A shortcut worth trying\n\nImagine a robot that already knows a safe route through a maze. Trying a side passage costs time today, but the passage might shorten every future trip. The value of exploring depends partly on how many trips the robot has left.",
+        "tags": [
+          "learning",
+          "optimization",
+          "decisions"
+        ],
+        "star": false,
+        "updated": "2026-12-23T05:41:00.000Z"
+      },
+      {
+        "id": "transformers",
+        "title": "Transformers",
+        "x": 421,
+        "y": 73,
+        "size": 21,
+        "rank": 2,
+        "c": "ml",
+        "body": "A transformer uses attention to exchange information between tokens. Each layer combines this exchange with a small network applied to each token separately.\n\n## Where order enters\n\nThe phrases “dogs chase cats” and “cats chase dogs” contain the same words. A model needs a way to distinguish their positions. Positional embeddings and rotary encodings are two ways to give a transformer information about word order.",
+        "tags": [
+          "neural networks",
+          "attention",
+          "language"
+        ],
+        "star": false,
+        "updated": "2026-12-23T04:23:00.000Z"
+      },
+      {
+        "id": "attention",
+        "title": "Attention",
+        "x": 541,
+        "y": 38,
+        "size": 14,
+        "rank": 3,
+        "c": "ml",
+        "body": "Attention lets a model weight the information it gathers from other tokens. The weights depend on both the token asking for information and the available context.\n\n## Reading the weights\n\nA query is compared with several keys. A softmax turns the resulting scores into weights that sum to one. The output is a weighted average of the corresponding value vectors. A large weight alone says little about the size of that value vector.",
+        "tags": [
+          "attention",
+          "linear algebra",
+          "language"
+        ],
+        "star": false,
+        "updated": "2026-12-23T03:05:00.000Z"
+      },
+      {
+        "id": "embeddings",
+        "title": "Embeddings",
+        "x": 362,
+        "y": 262,
+        "size": 17,
+        "rank": 2,
+        "c": "ml",
+        "body": "An embedding represents an object as a vector. Its usefulness depends on whether nearby vectors correspond to objects that are similar for the task at hand.\n\n## A quick inspection\n\nChoose a few papers from different fields and inspect their nearest neighbors. Do papers cluster by subject, writing style, or publication venue? Each pattern reveals something about the representation, and only some will help with a literature search.",
+        "tags": [
+          "vectors",
+          "representations",
+          "search"
+        ],
+        "star": false,
+        "updated": "2026-12-23T01:47:00.000Z"
+      },
+      {
+        "id": "cnn",
+        "title": "Convolutional Networks",
+        "x": 602,
+        "y": 126,
+        "size": 13,
+        "rank": 3,
+        "c": "ml",
+        "body": "Convolutional networks reuse a small set of learned filters across an input. A filter that detects an edge in one part of an image can detect it elsewhere.\n\n## Receptive field\n\nA single 3 by 3 filter sees nine input positions. Stack two such layers at stride one and a central output can depend on a 5 by 5 patch. The receptive field grows while each individual filter stays small.",
+        "tags": [
+          "neural networks",
+          "vision",
+          "representations"
+        ],
+        "star": false,
+        "updated": "2026-12-23T00:29:00.000Z"
+      },
+      {
+        "id": "generative",
+        "title": "Generative Models",
+        "x": 584,
+        "y": 506,
+        "size": 19,
+        "rank": 2,
+        "c": "ml",
+        "body": "Generative models learn patterns in a data distribution so they can produce new samples. Different approaches break the sampling problem into different steps.\n\n## Two ways to generate\n\nA language model can draw one token at a time, conditioning each draw on the preceding text. An image diffusion model can start with noise and gradually refine the entire image. Both approaches turn a complicated sampling problem into a sequence of simpler predictions.",
+        "tags": [
+          "generative models",
+          "probability",
+          "sampling"
+        ],
+        "star": false,
+        "updated": "2026-12-22T23:11:00.000Z"
+      },
+      {
+        "id": "learning",
+        "title": "Representation Learning",
+        "x": 445,
+        "y": 560,
+        "size": 16,
+        "rank": 3,
+        "c": "ml",
+        "body": "Representation learning discovers useful features from data. A good representation makes the distinctions we care about easier for a downstream model to recover.\n\n## A linear probe\n\nFreeze a trained encoder and fit a linear classifier on its outputs. If the classifier performs well on held-out examples, the target information is easy to recover with a linear boundary. A poor score leaves open the possibility of a more complicated boundary.",
+        "tags": [
+          "representations",
+          "learning",
+          "evaluation"
+        ],
+        "star": false,
+        "updated": "2026-12-22T21:53:00.000Z"
+      },
+      {
+        "id": "math",
+        "title": "Mathematics",
+        "x": 212,
+        "y": 185,
+        "size": 48,
+        "rank": 1,
+        "c": "math",
+        "body": "Mathematics studies patterns and relationships through precise definitions and reasoning. A useful abstraction often connects problems that look unrelated.\n\n## One object, several views\n\nA network of cities can be drawn as a graph, stored as a matrix, or explored through a random walk. Each view makes a different question easier to ask. I use the drawing for routes, the matrix for computations, and the walk for long-run behavior.",
+        "tags": [
+          "foundations",
+          "graphs",
+          "linear algebra"
+        ],
+        "star": false,
+        "updated": "2026-12-22T20:35:00.000Z"
+      },
+      {
+        "id": "linalg",
+        "title": "Linear Algebra",
+        "x": 298,
+        "y": 94,
+        "size": 24,
+        "rank": 1,
+        "c": "math",
+        "body": "Linear algebra studies vectors, vector spaces, and the maps that preserve addition and scaling. A matrix describes one such map in chosen coordinates.\n\n## Reading the columns\n\nTo understand a two-dimensional transformation, start with the two standard basis vectors. Their images are the columns of the matrix. Draw those columns and the parallelogram they span. Its area shows how much the transformation scales a unit square.",
+        "tags": [
+          "vectors",
+          "matrices",
+          "linear algebra"
+        ],
+        "star": false,
+        "updated": "2026-12-22T19:17:00.000Z"
+      },
+      {
+        "id": "graphs",
+        "title": "Graph Theory",
+        "x": 193,
+        "y": 310,
+        "size": 25,
+        "rank": 1,
+        "c": "math",
+        "body": "Graph theory studies objects and their connections. Vertices represent the objects, while edges record the particular relationship we want to investigate.\n\n## The meaning of an edge\n\nTwo papers can be connected because one cites the other or because they share an author. Citations have a direction. Shared authorship is symmetric. The same set of papers produces two different graphs and two different answers to the question of which paper is central.",
+        "tags": [
+          "graphs",
+          "networks",
+          "foundations"
+        ],
+        "star": true,
+        "updated": "2026-12-22T17:59:00.000Z"
+      },
+      {
+        "id": "calculus",
+        "title": "Calculus",
+        "x": 86,
+        "y": 183,
+        "size": 17,
+        "rank": 2,
+        "c": "math",
+        "body": "Calculus connects local rates of change with accumulated quantities. Derivatives describe how a function changes nearby, while integrals add contributions over a range.\n\n## A walk by the lake\n\nA GPS trace records position over time. The slope of a position curve gives velocity along an axis. Integrating that velocity recovers displacement. To recover total distance along the route, integrate speed instead, so a return trip adds to the total.",
+        "tags": [
+          "calculus",
+          "foundations"
+        ],
+        "star": false,
+        "updated": "2026-12-22T16:41:00.000Z"
+      },
+      {
+        "id": "opt",
+        "title": "Optimization",
+        "x": 237,
+        "y": 41,
+        "size": 15,
+        "rank": 3,
+        "c": "math",
+        "body": "Optimization searches for a choice that minimizes or maximizes an objective under given constraints. In machine learning, the choices are often model parameters.\n\n## Step size matters\n\nImagine descending a narrow valley with steep sides and a gently sloping floor. A large step can send you bouncing between the walls. A small one can make progress along the valley painfully slow. Rescaling coordinates can change that tradeoff.",
+        "tags": [
+          "optimization",
+          "calculus",
+          "learning"
+        ],
+        "star": false,
+        "updated": "2026-12-22T15:23:00.000Z"
+      },
+      {
+        "id": "eigen",
+        "title": "Eigenvalues",
+        "x": 107,
+        "y": 75,
+        "size": 14,
+        "rank": 3,
+        "c": "math",
+        "body": "An eigenvector is a nonzero vector that a linear map scales by a single number. That number, the eigenvalue, describes the effect along that direction.\n\n## Repeated transformations\n\nSuppose a matrix doubles horizontal components and halves vertical ones. Its eigenvalues are 2 and 0.5. Apply the matrix several times to a vector with both components and the horizontal component soon dominates. The two scaling factors explain the long-run behavior.",
+        "tags": [
+          "matrices",
+          "linear algebra",
+          "vectors"
+        ],
+        "star": false,
+        "updated": "2026-12-22T14:05:00.000Z"
+      },
+      {
+        "id": "matrices",
+        "title": "Matrix Factorization",
+        "x": 57,
+        "y": 270,
+        "size": 12,
+        "rank": 4,
+        "c": "math",
+        "body": "Matrix factorization writes one matrix as a product of simpler matrices. The choice of factors determines which patterns are easy to see or compute.\n\n## A compact approximation\n\nThe singular value decomposition orders directions by their singular values. Keeping only the leading terms gives a lower-rank approximation. For a grayscale image, try comparing the storage cost and visual quality as the number of retained terms increases.",
+        "tags": [
+          "matrices",
+          "linear algebra",
+          "representations"
+        ],
+        "star": false,
+        "updated": "2026-12-22T12:47:00.000Z"
+      },
+      {
+        "id": "spectral",
+        "title": "Spectral Graph Theory",
+        "x": 291,
+        "y": 362,
+        "size": 12,
+        "rank": 4,
+        "c": "math",
+        "body": "Spectral graph theory connects the structure of a network with the eigenvalues and eigenvectors of matrices built from its edges.\n\n## Counting components\n\nFor an undirected graph with positive edge weights, the number of zero eigenvalues of its combinatorial Laplacian equals the number of connected components. Two completely disconnected triangles give two zero eigenvalues. Add one edge between them and only one zero eigenvalue remains.",
+        "tags": [
+          "graphs",
+          "linear algebra",
+          "matrices"
+        ],
+        "star": false,
+        "updated": "2026-12-22T11:29:00.000Z"
+      },
+      {
+        "id": "stats",
+        "title": "Statistics",
+        "x": 790,
+        "y": 182,
+        "size": 47,
+        "rank": 1,
+        "c": "stats",
+        "body": "Statistics uses data to describe variation and draw conclusions under uncertainty. The way observations are collected shapes which conclusions are reasonable.\n\n## A sampling question\n\nSuppose I want to estimate how long people spend reading each day. A survey conducted at the library will miss many people who rarely read. Collecting more responses at the same location can make the estimate more precise while leaving the selection bias intact.",
+        "tags": [
+          "statistics",
+          "sampling",
+          "uncertainty"
+        ],
+        "star": false,
+        "updated": "2026-12-22T10:11:00.000Z"
+      },
+      {
+        "id": "bayes",
+        "title": "Bayesian Inference",
+        "x": 776,
+        "y": 320,
+        "size": 26,
+        "rank": 1,
+        "c": "stats",
+        "body": "Bayesian inference updates uncertainty about a quantity as evidence arrives. The posterior combines prior beliefs with the likelihood of the observed data.\n\n## A coin example\n\nStart with a uniform prior on the probability of heads. Observe seven heads and three tails in ten independent flips. The posterior is a Beta distribution with parameters 8 and 4. Its mean is two thirds, a little closer to one half than the observed fraction.",
+        "tags": [
+          "bayesian",
+          "probability",
+          "uncertainty"
+        ],
+        "star": true,
+        "updated": "2026-12-22T08:53:00.000Z"
+      },
+      {
+        "id": "probability",
+        "title": "Probability",
+        "x": 890,
+        "y": 101,
+        "size": 21,
+        "rank": 1,
+        "c": "stats",
+        "body": "Probability gives a mathematical language for uncertain outcomes. A conditional probability describes the chance of an event given some additional information.\n\n## Changing the sample space\n\nRoll a fair six-sided die. The chance of rolling a six is one in six. Now suppose someone tells you the roll was even. Only three equally likely outcomes remain, and the chance of a six becomes one in three.",
+        "tags": [
+          "probability",
+          "uncertainty",
+          "foundations"
+        ],
+        "star": false,
+        "updated": "2026-12-22T07:35:00.000Z"
+      },
+      {
+        "id": "inference",
+        "title": "Causal Inference",
+        "x": 910,
+        "y": 250,
+        "size": 14,
+        "rank": 3,
+        "c": "stats",
+        "body": "Causal inference asks what would change under an intervention. An observed association can arise because a third factor influences both quantities.\n\n## A weather example\n\nOn hot days, ice cream sales rise and more people visit the beach. A graph with temperature pointing to both variables explains why the two can move together. Comparing days with similar weather can help separate that shared influence from other explanations.",
+        "tags": [
+          "causality",
+          "graphs",
+          "statistics"
+        ],
+        "star": false,
+        "updated": "2026-12-22T06:17:00.000Z"
+      },
+      {
+        "id": "markov",
+        "title": "Markov Chains",
+        "x": 736,
+        "y": 56,
+        "size": 14,
+        "rank": 3,
+        "c": "stats",
+        "body": "A Markov chain models transitions between states. Given the current state, the distribution of the next state is independent of the earlier path.\n\n## A walk through notes\n\nStart at a note and follow one of its links uniformly at random. Repeat the rule at every step. On a connected undirected graph, the long-run fraction of visits to a note is proportional to its degree. Highly connected notes naturally attract more visits.",
+        "tags": [
+          "probability",
+          "graphs",
+          "sampling"
+        ],
+        "star": false,
+        "updated": "2026-12-22T04:59:00.000Z"
+      },
+      {
+        "id": "distribution",
+        "title": "Distributions",
+        "x": 968,
+        "y": 181,
+        "size": 12,
+        "rank": 4,
+        "c": "stats",
+        "body": "A probability distribution describes how probability is spread across possible outcomes. Its shape can reveal patterns that a single average conceals.\n\n## Same mean, different stories\n\nOne bus arrives every ten minutes. Another alternates between gaps of two and eighteen minutes. Both have a mean gap of ten minutes. Someone arriving at a random time is more likely to land in a long gap, so the second service feels less frequent.",
+        "tags": [
+          "probability",
+          "statistics",
+          "uncertainty"
+        ],
+        "star": false,
+        "updated": "2026-12-22T03:41:00.000Z"
+      },
+      {
+        "id": "sampling",
+        "title": "Monte Carlo Methods",
+        "x": 914,
+        "y": 349,
+        "size": 16,
+        "rank": 3,
+        "c": "stats",
+        "body": "Monte Carlo methods approximate quantities by averaging over random samples. They are especially useful when a direct calculation involves many dimensions.\n\n## Estimating an area\n\nDraw points uniformly in a square with a circle inscribed inside it. Count the fraction that fall inside the circle. Multiplying that fraction by four estimates π. With independent draws, reducing the standard error by half typically takes four times as many points.",
+        "tags": [
+          "sampling",
+          "probability",
+          "simulation"
+        ],
+        "star": false,
+        "updated": "2026-12-22T02:23:00.000Z"
+      },
+      {
+        "id": "regression",
+        "title": "Regression",
+        "x": 671,
+        "y": 211,
+        "size": 18,
+        "rank": 2,
+        "c": "stats",
+        "body": "Regression models how a numerical outcome varies with one or more predictors. A fitted line offers a simple first description of that relationship.\n\n## Inspect the residuals\n\nAfter fitting a line, plot the observed values minus the fitted values against the predictions. A curved pattern suggests the line missed some structure. A widening fan suggests the size of the errors changes across the range of predictions.",
+        "tags": [
+          "statistics",
+          "prediction",
+          "evaluation"
+        ],
+        "star": false,
+        "updated": "2026-12-22T01:05:00.000Z"
+      },
+      {
+        "id": "cs",
+        "title": "Computer Science",
+        "x": 208,
+        "y": 562,
+        "size": 47,
+        "rank": 1,
+        "c": "cs",
+        "body": "Computer science studies computation, from the limits of what can be solved to the practical cost of representing and processing information.\n\n## Two questions for every algorithm\n\nFirst, why does the procedure give the right answer for every valid input? Second, how do its time and memory requirements grow with the input? A convincing solution needs both arguments. A few quick examples can help find mistakes before attempting a proof.",
+        "tags": [
+          "algorithms",
+          "foundations",
+          "complexity"
+        ],
+        "star": false,
+        "updated": "2026-12-21T23:47:00.000Z"
+      },
+      {
+        "id": "algorithms",
+        "title": "Algorithms",
+        "x": 140,
+        "y": 428,
+        "size": 24,
+        "rank": 1,
+        "c": "cs",
+        "body": "An algorithm specifies a sequence of operations for solving a problem. A useful design insight can remove most of the work a direct approach would require.\n\n## Halving the search space\n\nBinary search exploits the order of a sorted list. Comparing the target with the middle element rules out roughly half the remaining candidates each time. Even a list of a million items takes only about twenty comparisons to search.",
+        "tags": [
+          "algorithms",
+          "search",
+          "complexity"
+        ],
+        "star": false,
+        "updated": "2026-12-21T22:29:00.000Z"
+      },
+      {
+        "id": "data",
+        "title": "Data Structures",
+        "x": 76,
+        "y": 658,
+        "size": 19,
+        "rank": 2,
+        "c": "cs",
+        "body": "A data structure organizes information around the operations a program needs to perform. Faster access often comes at the cost of extra space or slower updates.\n\n## Storing a graph\n\nAn adjacency matrix makes it easy to check whether two nodes share an edge, but it reserves space for every possible pair. An adjacency list records actual neighbors and is often a better fit for a sparse network.",
+        "tags": [
+          "algorithms",
+          "graphs",
+          "complexity"
+        ],
+        "star": false,
+        "updated": "2026-12-21T21:11:00.000Z"
+      },
+      {
+        "id": "complexity",
+        "title": "Complexity Theory",
+        "x": 325,
+        "y": 650,
+        "size": 16,
+        "rank": 3,
+        "c": "cs",
+        "body": "Complexity theory studies the resources needed to solve computational problems. Growth rates let us compare approaches across different input sizes.\n\n## The cost of all pairs\n\nA collection of 100 notes contains 4,950 distinct unordered pairs. At 1,000 notes the count rises to 499,500. A tenfold increase in the number of notes produces roughly a hundredfold increase in pair comparisons. That is the practical cost of quadratic growth.",
+        "tags": [
+          "complexity",
+          "algorithms",
+          "foundations"
+        ],
+        "star": false,
+        "updated": "2026-12-21T19:53:00.000Z"
+      },
+      {
+        "id": "distributed",
+        "title": "Distributed Systems",
+        "x": 188,
+        "y": 711,
+        "size": 14,
+        "rank": 3,
+        "c": "cs",
+        "body": "Distributed systems coordinate work across computers that communicate by sending messages. A central difficulty is deciding what to do when a reply is delayed.\n\n## An ambiguous timeout\n\nA client saves a note but never receives confirmation. The server might have saved the note before the reply was lost. Repeating the request with the same unique operation identifier lets the server recognize a retry and avoid creating a duplicate.",
+        "tags": [
+          "networks",
+          "systems",
+          "reliability"
+        ],
+        "star": false,
+        "updated": "2026-12-21T18:35:00.000Z"
+      },
+      {
+        "id": "search",
+        "title": "Graph Traversal",
+        "x": 39,
+        "y": 510,
+        "size": 14,
+        "rank": 4,
+        "c": "cs",
+        "body": "Graph traversal visits vertices by following edges. The order in which waiting vertices are processed determines how the search spreads through a network.\n\n## Breadth or depth\n\nBreadth-first search uses a queue and reaches vertices in layers of increasing distance. It finds a shortest path when each edge has equal cost. Depth-first search follows one branch until it must backtrack, a useful pattern for exploring dependencies.",
+        "tags": [
+          "graphs",
+          "search",
+          "algorithms"
+        ],
+        "star": false,
+        "updated": "2026-12-21T17:17:00.000Z"
+      },
+      {
+        "id": "networks",
+        "title": "Networks",
+        "x": 235,
+        "y": 476,
+        "size": 17,
+        "rank": 2,
+        "c": "cs",
+        "body": "Network science studies how patterns of connection shape the behavior of a system. Different measures of importance can single out very different vertices.\n\n## A bridge between groups\n\nImagine two tightly connected research groups with just one collaboration between them. The researchers on that link may have few collaborators of their own. Yet many shortest paths pass through both of them, giving them high betweenness centrality.",
+        "tags": [
+          "networks",
+          "graphs",
+          "systems"
+        ],
+        "star": false,
+        "updated": "2026-12-21T15:59:00.000Z"
+      },
+      {
+        "id": "info",
+        "title": "Information Theory",
+        "x": 390,
+        "y": 714,
+        "size": 18,
+        "rank": 2,
+        "c": "cs",
+        "body": "Information theory measures uncertainty and the cost of describing outcomes. Entropy is the average information gained when an outcome is revealed.\n\n## Predictability and compression\n\nA fair coin produces one bit of entropy per independent flip. A coin that almost always lands heads produces less. Over a long sequence, a good compression scheme can exploit that predictability and use fewer bits per flip on average.",
+        "tags": [
+          "probability",
+          "information",
+          "foundations"
+        ],
+        "star": false,
+        "updated": "2026-12-21T14:41:00.000Z"
+      },
+      {
+        "id": "bio",
+        "title": "Computational Biology",
+        "x": 777,
+        "y": 557,
+        "size": 48,
+        "rank": 1,
+        "c": "bio",
+        "body": "Computational biology uses mathematical models and algorithms to study living systems. A single biological object can have several useful computational representations.\n\n## Three views of a protein\n\nA sequence records the order of amino acids. A set of coordinates describes a three-dimensional structure. A graph can highlight which residues lie close together in space. Each view preserves different information, so the research question should guide the choice.",
+        "tags": [
+          "biology",
+          "representations",
+          "proteins"
+        ],
+        "star": false,
+        "updated": "2026-12-21T13:23:00.000Z"
+      },
+      {
+        "id": "proteins",
+        "title": "Protein Classification",
+        "x": 597,
+        "y": 622,
+        "size": 24,
+        "rank": 1,
+        "c": "bio",
+        "body": "Protein classification groups proteins according to properties such as their structure, evolutionary history, or function. These groupings need not coincide.\n\n## Reading a label\n\nA structural class describes how parts of a protein are arranged in space. A functional label describes a role the protein plays. A protein may have several roles, so a single label can hide important distinctions. I record what each label means before comparing results across datasets.",
+        "tags": [
+          "proteins",
+          "classification",
+          "biology"
+        ],
+        "star": true,
+        "updated": "2026-12-21T12:05:00.000Z"
+      },
+      {
+        "id": "folding",
+        "title": "Protein Folding",
+        "x": 896,
+        "y": 482,
+        "size": 20,
+        "rank": 2,
+        "c": "bio",
+        "body": "Protein folding describes how a chain of amino acids adopts a three-dimensional arrangement. The folded state usually includes a range of related conformations.\n\n## A landscape metaphor\n\nThink of each possible conformation as a point on a landscape whose height represents free energy. A broad valley can contain many similar structures. The picture helps explain how a protein can retain its overall shape while individual regions continue to move.",
+        "tags": [
+          "proteins",
+          "structure",
+          "biology"
+        ],
+        "star": false,
+        "updated": "2026-12-21T10:47:00.000Z"
+      },
+      {
+        "id": "genomics",
+        "title": "Genomics",
+        "x": 828,
+        "y": 683,
+        "size": 20,
+        "rank": 1,
+        "c": "bio",
+        "body": "Genomics studies the complete genetic material of organisms. It considers how genes, regulatory regions, and other sequences are organized across a genome.\n\n## Reading a genome browser\n\nA genome browser places several layers of information along the same coordinate axis. One layer may show gene boundaries and another may show regions shared across species. The common axis makes it possible to ask which features occupy the same stretches of the genome.",
+        "tags": [
+          "genomics",
+          "biology",
+          "visualization"
+        ],
+        "star": false,
+        "updated": "2026-12-21T09:29:00.000Z"
+      },
+      {
+        "id": "dna",
+        "title": "DNA Sequencing",
+        "x": 956,
+        "y": 610,
+        "size": 14,
+        "rank": 3,
+        "c": "bio",
+        "body": "DNA sequencing determines the order of bases in DNA. The resulting letters are measurements, and uncertainty can vary from one position to the next.\n\n## What a read represents\n\nA sequencing read describes a stretch of DNA observed by an instrument. Its sequence gives the inferred bases. Associated quality scores summarize confidence in those observations. Two reads can contain the same letters while carrying different levels of uncertainty.",
+        "tags": [
+          "genomics",
+          "uncertainty",
+          "biology"
+        ],
+        "star": false,
+        "updated": "2026-12-21T08:11:00.000Z"
+      },
+      {
+        "id": "systems",
+        "title": "Systems Biology",
+        "x": 685,
+        "y": 431,
+        "size": 15,
+        "rank": 3,
+        "c": "bio",
+        "body": "Systems biology studies how interactions among components give rise to behavior at the level of a whole system. Feedback is a recurring theme.\n\n## Thinking in loops\n\nIn a negative feedback loop, an increase in one quantity eventually triggers a response that counteracts the increase. A thermostat is a familiar analogy. The timing matters too. A delayed response can produce oscillations even when the feedback tends to restore balance.",
+        "tags": [
+          "systems",
+          "biology",
+          "networks"
+        ],
+        "star": false,
+        "updated": "2026-12-21T06:53:00.000Z"
+      },
+      {
+        "id": "pathways",
+        "title": "Biological Pathways",
+        "x": 796,
+        "y": 415,
+        "size": 12,
+        "rank": 4,
+        "c": "bio",
+        "body": "Biological pathways describe connected events in a living system. A pathway diagram selects a small set of relationships from a larger network.\n\n## Reading the legend\n\nAn arrow can represent a chemical transformation, a regulatory influence, or the movement of a molecule between locations. Before interpreting a path through a diagram, check the meaning of each edge. The same visual connection can express quite different biological relationships.",
+        "tags": [
+          "networks",
+          "biology",
+          "graphs"
+        ],
+        "star": false,
+        "updated": "2026-12-21T05:35:00.000Z"
+      },
+      {
+        "id": "structure",
+        "title": "Protein Structure",
+        "x": 673,
+        "y": 720,
+        "size": 15,
+        "rank": 3,
+        "c": "bio",
+        "body": "Protein structure describes the spatial organization of a protein, from local patterns in the backbone to the arrangement of several interacting chains.\n\n## Levels of organization\n\n- Primary structure records the order of amino acids.\n- Secondary structure includes local patterns such as helices and sheets.\n- Tertiary structure describes the overall arrangement of a single chain.\n- Quaternary structure describes how multiple chains fit together in a larger assembly.",
+        "tags": [
+          "proteins",
+          "structure",
+          "biology"
+        ],
+        "star": false,
+        "updated": "2026-12-21T04:17:00.000Z"
+      }
+    ],
+    "links": [
+      [
+        "ml",
+        "dl"
+      ],
+      [
+        "ml",
+        "gnn"
+      ],
+      [
+        "ml",
+        "rl"
+      ],
+      [
+        "ml",
+        "linalg"
+      ],
+      [
+        "ml",
+        "bayes"
+      ],
+      [
+        "ml",
+        "opt"
+      ],
+      [
+        "ml",
+        "regression"
+      ],
+      [
+        "ml",
+        "algorithms"
+      ],
+      [
+        "ml",
+        "learning"
+      ],
+      [
+        "ml",
+        "generative"
+      ],
+      [
+        "ml",
+        "stats"
+      ],
+      [
+        "dl",
+        "transformers"
+      ],
+      [
+        "dl",
+        "cnn"
+      ],
+      [
+        "dl",
+        "learning"
+      ],
+      [
+        "dl",
+        "embeddings"
+      ],
+      [
+        "dl",
+        "generative"
+      ],
+      [
+        "gnn",
+        "graphs"
+      ],
+      [
+        "gnn",
+        "dl"
+      ],
+      [
+        "gnn",
+        "embeddings"
+      ],
+      [
+        "gnn",
+        "networks"
+      ],
+      [
+        "gnn",
+        "proteins"
+      ],
+      [
+        "rl",
+        "markov"
+      ],
+      [
+        "rl",
+        "opt"
+      ],
+      [
+        "transformers",
+        "attention"
+      ],
+      [
+        "transformers",
+        "embeddings"
+      ],
+      [
+        "attention",
+        "embeddings"
+      ],
+      [
+        "learning",
+        "embeddings"
+      ],
+      [
+        "learning",
+        "proteins"
+      ],
+      [
+        "cnn",
+        "learning"
+      ],
+      [
+        "generative",
+        "bayes"
+      ],
+      [
+        "math",
+        "linalg"
+      ],
+      [
+        "math",
+        "graphs"
+      ],
+      [
+        "math",
+        "calculus"
+      ],
+      [
+        "math",
+        "opt"
+      ],
+      [
+        "linalg",
+        "eigen"
+      ],
+      [
+        "linalg",
+        "matrices"
+      ],
+      [
+        "linalg",
+        "graphs"
+      ],
+      [
+        "linalg",
+        "embeddings"
+      ],
+      [
+        "graphs",
+        "spectral"
+      ],
+      [
+        "graphs",
+        "networks"
+      ],
+      [
+        "graphs",
+        "search"
+      ],
+      [
+        "calculus",
+        "opt"
+      ],
+      [
+        "opt",
+        "linalg"
+      ],
+      [
+        "opt",
+        "algorithms"
+      ],
+      [
+        "spectral",
+        "eigen"
+      ],
+      [
+        "spectral",
+        "linalg"
+      ],
+      [
+        "spectral",
+        "gnn"
+      ],
+      [
+        "eigen",
+        "matrices"
+      ],
+      [
+        "matrices",
+        "embeddings"
+      ],
+      [
+        "stats",
+        "probability"
+      ],
+      [
+        "stats",
+        "bayes"
+      ],
+      [
+        "stats",
+        "regression"
+      ],
+      [
+        "stats",
+        "distribution"
+      ],
+      [
+        "stats",
+        "inference"
+      ],
+      [
+        "bayes",
+        "probability"
+      ],
+      [
+        "bayes",
+        "sampling"
+      ],
+      [
+        "bayes",
+        "inference"
+      ],
+      [
+        "probability",
+        "distribution"
+      ],
+      [
+        "probability",
+        "markov"
+      ],
+      [
+        "markov",
+        "sampling"
+      ],
+      [
+        "sampling",
+        "distribution"
+      ],
+      [
+        "regression",
+        "inference"
+      ],
+      [
+        "regression",
+        "linalg"
+      ],
+      [
+        "inference",
+        "probability"
+      ],
+      [
+        "cs",
+        "algorithms"
+      ],
+      [
+        "cs",
+        "data"
+      ],
+      [
+        "cs",
+        "complexity"
+      ],
+      [
+        "cs",
+        "networks"
+      ],
+      [
+        "cs",
+        "distributed"
+      ],
+      [
+        "cs",
+        "info"
+      ],
+      [
+        "algorithms",
+        "data"
+      ],
+      [
+        "algorithms",
+        "search"
+      ],
+      [
+        "algorithms",
+        "complexity"
+      ],
+      [
+        "data",
+        "search"
+      ],
+      [
+        "data",
+        "graphs"
+      ],
+      [
+        "complexity",
+        "info"
+      ],
+      [
+        "distributed",
+        "networks"
+      ],
+      [
+        "distributed",
+        "data"
+      ],
+      [
+        "networks",
+        "systems"
+      ],
+      [
+        "info",
+        "probability"
+      ],
+      [
+        "info",
+        "learning"
+      ],
+      [
+        "search",
+        "networks"
+      ],
+      [
+        "bio",
+        "proteins"
+      ],
+      [
+        "bio",
+        "genomics"
+      ],
+      [
+        "bio",
+        "systems"
+      ],
+      [
+        "bio",
+        "pathways"
+      ],
+      [
+        "bio",
+        "folding"
+      ],
+      [
+        "proteins",
+        "structure"
+      ],
+      [
+        "proteins",
+        "folding"
+      ],
+      [
+        "proteins",
+        "genomics"
+      ],
+      [
+        "proteins",
+        "ml"
+      ],
+      [
+        "genomics",
+        "dna"
+      ],
+      [
+        "genomics",
+        "pathways"
+      ],
+      [
+        "dna",
+        "algorithms"
+      ],
+      [
+        "folding",
+        "structure"
+      ],
+      [
+        "systems",
+        "pathways"
+      ],
+      [
+        "systems",
+        "graphs"
+      ],
+      [
+        "structure",
+        "bio"
+      ],
+      [
+        "pathways",
+        "gnn"
+      ]
+    ],
+    "collections": [
+      {
+        "id": "ml",
+        "name": "Artificial Intelligence",
+        "icon": "BrainCircuit",
+        "color": "#7254ed"
+      },
+      {
+        "id": "math",
+        "name": "Mathematics",
+        "icon": "Sigma",
+        "color": "#3688ee"
+      },
+      {
+        "id": "stats",
+        "name": "Statistics",
+        "icon": "ChartColumn",
+        "color": "#0fb798"
+      },
+      {
+        "id": "cs",
+        "name": "Computer Science",
+        "icon": "CodeXml",
+        "color": "#f69439"
+      },
+      {
+        "id": "bio",
+        "name": "Biology",
+        "icon": "Dna",
+        "color": "#e75c97"
+      }
+    ],
+    "recent": [
+      "gnn",
+      "bayes",
+      "linalg"
+    ],
+    "options": {
+      "labels": true,
+      "tags": true,
+      "dots": true
+    }
+  },
+  "view": "connected",
+  "bridges": [
+    [
+      "strength",
+      "ml"
+    ],
+    [
+      "sound",
+      "graphs"
+    ],
+    [
+      "photo",
+      "cnn"
+    ],
+    [
+      "album",
+      "data"
+    ],
+    [
+      "people",
+      "networks"
+    ]
+  ],
+  "connected": {
+    "options": {
+      "labels": true,
+      "tags": true,
+      "dots": false
+    },
+    "recent": []
+  },
+  "included": [
+    "math"
+  ],
+  "examples": true
+}

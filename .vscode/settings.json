@@ -1,0 +1,7 @@
+{
+  "files.eol": "\n",
+  "editor.tabSize": 2,
+  "search.exclude": { "**/node_modules": true, "**/.next": true, "**/.turbo": true, "**/coverage": true },
+  "files.exclude": { "**/.DS_Store": true },
+  "[markdown]": { "editor.wordWrap": "on" }
+}

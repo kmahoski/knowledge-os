@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Knowledge OS — Preview v2",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "tools/serve.mjs"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always"
+      },
+      "problemMatcher": {
+        "owner": "knowledge-os",
+        "pattern": {
+          "regexp": "^(.+):(\\d+):(\\d+) (.+)$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "message": 4
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^Starting Knowledge OS",
+          "endsPattern": "^Knowledge OS ready at "
+        }
+      }
+    },
+    {
+      "label": "Knowledge OS — Verify reference",
+      "type": "npm",
+      "script": "verify",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

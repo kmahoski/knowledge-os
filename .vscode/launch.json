@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Knowledge OS — Chrome (v2 demo)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://127.0.0.1:4173/",
+      "webRoot": "${workspaceFolder}/apps/demo",
+      "preLaunchTask": "Knowledge OS — Preview v2"
+    }
+  ]
+}
