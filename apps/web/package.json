@@ -1,0 +1,40 @@
+{
+  "name": "knowledge-os-web",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "web": "node scripts/assets.mjs && NEXT_TELEMETRY_DISABLED=1 next dev --webpack -H 127.0.0.1 -p 3010",
+    "build": "node scripts/assets.mjs && NEXT_TELEMETRY_DISABLED=1 next build --webpack && node scripts/cache.mjs",
+    "start": "NEXT_TELEMETRY_DISABLED=1 next start -H 127.0.0.1 -p 3110",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app components lib tests e2e bench",
+    "test:web": "tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "bench:web": "tsx tests/library.bench.ts",
+    "bench:browser": "playwright test --config playwright.bench.config.ts",
+    "bench:review": "tsx tests/review.bench.ts",
+    "bench:discover": "tsx tests/discovery.bench.ts"
+  },
+  "dependencies": {
+    "lucide-react": "1.96.0",
+    "mdast-util-from-markdown": "2.1.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "^22",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "^19",
+    "eslint": "10.9.0",
+    "eslint-plugin-react-hooks": "^7",
+    "fake-indexeddb": "^6",
+    "prettier": "^3",
+    "sharp": "^0.34",
+    "tsx": "^4",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.77.0"
+  }
+}

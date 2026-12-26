@@ -3,12 +3,28 @@
   "private": true,
   "version": "0.2.0",
   "description": "Knowledge OS • personal knowledge, domain notes and opt-in connected views",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
   "scripts": {
     "dev": "node tools/serve.mjs",
     "demo": "node tools/serve.mjs",
     "test": "node --test tests/contract.test.mjs tests/portable.test.mjs",
     "fixtures:check": "node tools/fixtures.mjs",
-    "verify": "npm run fixtures:check && npm test"
-  }
+    "verify": "npm run fixtures:check && npm test",
+    "web": "npm run web --workspace apps/web",
+    "build": "npm run build --workspace apps/web",
+    "typecheck": "npm run typecheck --workspace apps/web",
+    "lint": "npm run lint --workspace apps/web",
+    "test:web": "npm run test:web --workspace apps/web",
+    "test:e2e": "npm run test:e2e --workspace apps/web",
+    "start": "npm run start --workspace apps/web",
+    "bench:web": "npm run bench:web --workspace apps/web",
+    "bench:browser": "npm run bench:browser --workspace apps/web",
+    "bench:review": "npm run bench:review --workspace apps/web",
+    "bench:discover": "npm run bench:discover --workspace apps/web"
+  },
+  "workspaces": [
+    "apps/web"
+  ]
 }
